@@ -26,3 +26,37 @@ body {
 .header-right li{
     margin-right: 2%;
 }
+
+.bild{
+    text-align: center;
+    margin: 150px auto;
+
+}
+
+.right-half{
+    width: 50%;
+    height: 100vh;
+    float: right;
+    background-color: white;
+    color: black;
+
+}
+.left-half{
+    width: 50%;
+    height: 100vh;
+    float: left;
+    clear: both;
+    background-color: black;
+}
+
+.text{
+    text-align: center;
+    margin: 250px;
+    white-space: nowrap;
+
+}
+
+.bild img{
+    border-radius: 100%;
+
+}
